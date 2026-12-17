@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Phone Contact</title>
+
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+    
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+
+</head>
+<body>
+    <h1>My Phone Contact</h1>
+    <p>Introduction to Objects in JavaScript</p>
+
+    <div class="card-body">
+        <h5 class="card-title">Contact Details</h5>
+        <ul>
+            <li>
+                <span>Name -</span>
+                <strong id="name">-</strong>
+            </li>
+            <li>
+                <span>Phone -</span>
+                <strong id="phone">-</strong>
+            </li>
+            <li>
+                <span>School -</span>
+                <strong id="school">-</strong>
+            </li>
+            <li>
+                <span>City -</span>
+                <strong id="city">-</strong>
+            </li>
+        </ul>
+    </div>
+
+    <script>
+        var myContact = {
+            name: "Riya Sharma",
+            phone: "98765-43210",
+            school: "Sunrise Academy",
+            city: "Mumbai"
+        };
+        var n1 = document.getElementById("name");
+        n1.textContent= myContact.name
+        var n2 = document.getElementById("phone");
+        n2.textContent = myContact.phone
+        var n3 = document.getElementById("school");
+        n3.textContent = myContact.school
+        var n4 = document.getElementById("city");
+        n4.textContent = myContact.city
+    </script>
+</body>
+</html>
